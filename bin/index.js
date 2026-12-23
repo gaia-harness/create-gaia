@@ -17,7 +17,7 @@ import {GIT_INIT_ARGUMENTS} from './git-init.js';
 import {ensurePnpm} from './pnpm-bootstrap.js';
 
 const TEMPLATE_REPO = 'gaia-harness/gaia';
-const FALLBACK_VERSION = 'v2.4.0';
+const FALLBACK_VERSION = 'v2.4.1';
 
 const args = parseArgs(process.argv.slice(2));
 if (args.help) {
