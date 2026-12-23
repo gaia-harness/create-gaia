@@ -1,7 +1,7 @@
 {
   "name": "create-gaia",
   "version": "2.4.0",
-  "description": "Scaffolds GAIA, a serious harness for Claude Code: a monorepo with a React frontend, TypeScript, Tailwind, Vitest, Playwright, and Storybook.",
+  "description": "Scaffolds GAIA, a disciplined harness for Claude Code: a monorepo with a React frontend, TypeScript, Tailwind, Vitest, Playwright, and Storybook.",
   "keywords": [
     "gaia",
     "react",
